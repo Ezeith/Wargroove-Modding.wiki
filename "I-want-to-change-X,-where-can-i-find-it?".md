@@ -9,7 +9,7 @@ Section_2 contain .json related to animations.
 Config: Everything related to Attacks, Text, game configs (difficulty etc). More generally on how the game works.
 
 There's 2 really distinctives section:
-Section_1 have all the files related to attacks (.ukn file cause we didnt figure out which format is the real one, this is where hex editing can be useful)
+Section_1 have all the files related to Sound events (thanks to Andre111 for the info) (.ukn file cause we didnt figure out which format is the real one, this is where hex editing can be useful)
 Section_0 is where Achieviements, Credits, test features, Worlds, texts and UI are.
 
 
